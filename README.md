@@ -1,4 +1,4 @@
-# 🌟 七濑派对（Momo Hasegawa Fan Project）开源项目说明
+# 🌟 七濑派对（NanaseParty）开源项目说明
 
 ## 🛠️ 开发环境
 
