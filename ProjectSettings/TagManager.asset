@@ -7,6 +7,8 @@ TagManager:
   - glound
   - Obstacle
   - BaoXiang
+  - Sword
+  - Monster
   layers:
   - Default
   - TransparentFX

@@ -21,8 +21,6 @@ namespace ScenesScripts.MiniGame.Rouge1
             }
             GameObject.Find("EventSystem").GetComponent<MonsterManager>().GenerateBaoXiang(this.gameObject.transform.position, this.gameObject.transform.rotation, this.transform.parent.transform);
             Destroy(this.gameObject);
-
-
         }
         private void OnBecameVisible ()
         {
@@ -31,7 +29,13 @@ namespace ScenesScripts.MiniGame.Rouge1
         private void Update ()
         {
             //canvas.transform.LookAt(Camera.main.transform);
-            bloodText.text = bloodVolume.ToString();
+            bloodText.text = Rouge1Utils.FormatBigInteger(bloodVolume);
+
+        }
+        public void Die ()
+        {
+            GameObject.Find("EventSystem").GetComponent<MonsterManager>().GenerateBaoXiang(this.gameObject.transform.position, this.gameObject.transform.rotation, this.transform.parent.transform);
+            Destroy(this.gameObject);
         }
     }
 }

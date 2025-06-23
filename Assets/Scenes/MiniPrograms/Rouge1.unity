@@ -1048,8 +1048,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 0.3
-  m_fontSizeBase: 0.3
+  m_fontSize: 0.2
+  m_fontSizeBase: 0.2
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1223,6 +1223,7 @@ MonoBehaviour:
   maxHorizontalSpeed: 8
   rb: {fileID: 1493599433}
   bloodCanvas: {fileID: 605933963}
+  bloodText: {fileID: 1335417168}
 --- !u!65 &1493599436
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1236,6 +1237,25 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 0.8207033, y: 1.1807941, z: 0.4989574}
   m_Center: {x: -0.009042382, y: 0.57904476, z: 0.0012289882}
+--- !u!114 &1493599437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1493599430}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccbe4e59c65dc294ea41545fcd60acb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  defaultSword: {fileID: 1009234309589011802, guid: b53f2cd67042a144cb41e8d16ec09382, type: 3}
+  Enhancedsword:
+  - {fileID: 3399388253201254649, guid: 0efe092018f147f4897a5b937556e640, type: 3}
+  - {fileID: 7826119697370941713, guid: b453d198066a9f64bb2105963ea49151, type: 3}
+  - {fileID: 5850885620424021170, guid: 3b0dded3e90460842b43636e6c012ebb, type: 3}
+  - {fileID: 3883272179686055365, guid: d12eb3ddcdf2e9b478e8bc6a745083e6, type: 3}
+  - {fileID: 6071233259973180301, guid: 6236f2a14d80c4e4889306a1098b3855, type: 3}
 --- !u!4 &1685526026 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -1524071777678614537, guid: ba0ad9fbd6ee87348a884d1701375e2e, type: 3}

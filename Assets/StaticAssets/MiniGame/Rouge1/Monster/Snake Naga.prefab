@@ -4686,7 +4686,7 @@ GameObject:
   - component: {fileID: 4250219424902025196}
   m_Layer: 0
   m_Name: Snake Naga
-  m_TagString: Untagged
+  m_TagString: Monster
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

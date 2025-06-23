@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using TetraCreations.Attributes;
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -26,7 +27,8 @@ namespace ScenesScripts.MiniGame.Rouge1
         public Transform bloodCanvas;
 
         [Title("血量")]
-        public System.Numerics.BigInteger blood = 0;
+        public System.Numerics.BigInteger blood = 50;
+        public TextMeshProUGUI bloodText;
         private void Start ()
         {
             currentSpeed = baseSpeed;
@@ -49,14 +51,13 @@ namespace ScenesScripts.MiniGame.Rouge1
 
             this.transform.rotation = Quaternion.Euler(0, 90, 0);
 
+            bloodText.text = Rouge1Utils.FormatBigInteger(blood);
             //bloodCanvas.LookAt(Camera.main.transform);
         }
 
         private void FixedUpdate ()
         {
             // 合并前进和横向移动
-
-
             Vector3 movement = Vector3.right * currentSpeed * Time.fixedDeltaTime +
                            Vector3.forward * currentHorizontalSpeed * Time.fixedDeltaTime;
 
