@@ -1,0 +1,32 @@
+[
+  {
+	"id":"#01",
+    "title": "梅花糕",
+	"type":"food",
+	"describe":"增加 <color=#FFA500>10</color> 点好感度",
+    "url": "Texture2D/Shop/food1",
+  },
+   {
+	"id":"#02",
+    "title": "小蒸笼",
+	"type":"food",
+	"describe":"增加 <color=#FFA500>15</color> 点好感度",
+    "url": "Texture2D/Shop/food2",
+  },
+  {
+	"id":"#03",
+    "title": "马卡龙",
+	"type":"food",
+	"describe":"增加 <color=#FFA500>20</color> 点好感度",
+    "url": "Texture2D/Shop/food3",
+  },
+   {
+	"id":"#04",
+    "title": "",
+	"type":"food",
+	"describe":"增加 <color=#FFA500>30</color> 点好感度",
+    "url": "Texture2D/Shop/food4",
+  },
+  
+  
+]

@@ -1,0 +1,11 @@
+[
+  {
+	"type": "food",
+	"id":"#01",
+    "title": "梅花糕",
+    "coin": "coin",
+    "price": "10",
+	"describe":"增加 <color=#FFA500>10</color> 点好感度",
+    "url": "Texture2D/Shop/food1",
+  }
+]

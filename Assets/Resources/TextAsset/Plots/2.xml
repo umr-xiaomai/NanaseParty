@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+	<title>
+		<text>跳蚤市场的约定</text>
+		<img>livingroom1</img>
+	</title>
+
+	<Synopsis>与胡桃前往跳蚤市场，却发现了意外的线索...</Synopsis>
+	
+	<AudioList>
+		<Name Path="Normally_1">Normally</Name>
+	</AudioList>
+	
+	<BranchPlot>
+		<BranchPlotNode ID="S1">
+			<Speak CharacterID="1" Content="（突然压低声音）你看那个摊位！那个木雕小熊...是我们小时候在商场抽奖得到的同款！"></Speak>
+			<Speak CharacterID="2" Content="等等，摊主是不是在盯着我们..."></Speak>
+		</BranchPlotNode>
+		<BranchPlotNode ID="S2">
+			<Speak CharacterID="1" Content="（拽住玩家袖子）快看那个戴帽子的男人！他手里拿的...是商场当年的设计图纸！"></Speak>
+		</BranchPlotNode>
+	</BranchPlot>
+
+	<MainPlot>
+		<AddCharacter CharacterID="1" From="C1"></AddCharacter><!--胡桃-->
+		<AddCharacter CharacterID="2" From="C2"></AddCharacter><!--玩家-->
+		<AddCharacter CharacterID="3" From="C3"></AddCharacter><!--旁白-->
+
+		<ChangeBackImg Path="jishi"/>
+		<ChangeCharacterImg CharacterID="1" Img="Portrait-NULL"></ChangeCharacterImg>
+		<Speak CharacterID="3" Content="次日清晨，胡桃拖着我来到了传闻中的跳蚤市场。"></Speak>
+
+		<ChangeCharacterImg CharacterID="1" Img="Portrait-Happy1"></ChangeCharacterImg>
+		<Speak CharacterID="1" Content="哇——比想象中还热闹！那边有卖二手家具的，我们先去...咦？"></Speak>
+		<Speak CharacterID="1" Content="（突然停下脚步）那个角落的摊位...摆的东西好眼熟..."></Speak>
+
+		<ChangeCharacterImg CharacterID="1" Img="Portrait-Doubt"></ChangeCharacterImg>
+		<Speak CharacterID="2" Content="怎么都是些破旧的玩具和电器？等等...这个奥特曼贴纸..."></Speak>
+		<Speak CharacterID="2" Content="难道是当年商场儿童区的？"></Speak>
+		
+		<Speak CharacterID="3" Content="两位对这些‘古董’感兴趣？（笑）都是从北边废墟捡来的，价格好商量。"></Speak>
+
+		<ChangeCharacterImg CharacterID="1" Img="Portrait-Uncomfortable"></ChangeCharacterImg>
+		<Speak CharacterID="1" Content="北边废墟...就是被拆的商场对吧？为什么这些东西会..."></Speak>
+		<Speak CharacterID="3" Content="（突然严肃）听说拆迁当晚有人看见‘影子’在搬东西，第二天这些就散落在废墟周围了。"></Speak>
+
+		<Speak CharacterID="2" Content="影子？该不会是有人偷过来的吧?"></Speak>
+
+		<ChangeCharacterImg CharacterID="1" Img="Portrait-Conscientious"></ChangeCharacterImg>
+		<Speak CharacterID="1" Content="这个！底部刻着「2009.6」...是我们最后一次去商场那天的日期！"></Speak>
+
+		<Speak CharacterID="3" Content="摊主：（看在你们大声说道，快速抢回商品）不买就别乱碰！（收拾摊位准备离开）"></Speak>
+
+		<Black></Black>
+		<Speak CharacterID="3" Content="摊主匆忙离开后，胡桃从口袋里摸出一张皱巴巴的纸条——"></Speak>
+
+		<ChangeCharacterImg CharacterID="1" Img="Portrait-Happy1"></ChangeCharacterImg>
+		<Speak CharacterID="1" Content="刚才趁他不注意顺来的...上面写着「地下室保留物品清单」...还有商场的标志！"></Speak>
+		<Speak CharacterID="2" Content="胡桃你...但这确实证明商场里藏着什么。"></Speak>
+
+		<Speak CharacterID="1" Content="今晚就去探险吧！比买家具有意思多了~"></Speak>
+		<Speak CharacterID="2" Content="喂！至少先计划一下..."></Speak>
+
+		<Black></Black>
+		<ChangeBackImg Path="livingroom1"/>
+
+		<ChangeCharacterImg CharacterID="1" Img="Portrait-Normall"></ChangeCharacterImg>
+		<Speak CharacterID="1" Content="现在，让我们好好计划一下吧！"></Speak>
+		<Speak CharacterID="1" Content="首先，我们需要准备手电筒、绳子和防身的东西。（胡桃不知从哪里摸出一张商场旧平面图，在茶几上铺开）我查过了，商场虽然拆了主体，但地下室结构还在。"></Speak>
+
+		<Speak CharacterID="2" Content="（{Name}凑近看那张泛黄的图纸）你从哪儿搞到这个的？等等...这个红圈是什么？"></Speak>
+		<Speak CharacterID="1" Content="（上次同学聚会时从老保安儿子那儿要来的。）胡桃的指尖点在那个可疑的红圈上，（这里原本是配电室，但图纸上显示后面还有个隐藏空间。）"></Speak>
+		<Speak CharacterID="3" Content="窗外突然传来雷声，夏季的暴雨说来就来。雨点噼里啪啦打在玻璃上，胡桃却更兴奋了。"></Speak>
+		<Speak CharacterID="1" Content="完美天气！监控摄像头在这种天气最容易出故障。"></Speak>
+		<Speak CharacterID="2" Content="（你连这个都调查了？）{Name}哭笑不得，（但废墟现在肯定有保安值守吧？）"></Speak>
+		<Speak CharacterID="3" Content="胡桃神秘兮兮地从背包里掏出两件反光背心"></Speak>
+		<Speak CharacterID="1" Content="看，工程队的！我观察过，夜班保安会穿这种背心。我们假装是来检查积水情况的，混进去十分钟就够了。"></Speak>
+		<Speak CharacterID="2" Content="{Name}正想再说什么，手机突然震动。是条陌生号码发来的短信：（别去。那些东西不是被偷出来的——是自己跑出来的。）"></Speak>
+
+		<ChangeCharacterImg CharacterID="1" Img="Portrait-Conscientious"></ChangeCharacterImg>
+		<Speak CharacterID="1" Content="（恶作剧吧？说不定是那个摊主...）"></Speak>
+		<Speak CharacterID="3" Content="她话音未落，短信自动消失了，就像从未出现过。"></Speak>
+		<Speak CharacterID="3" Content="雨声中，远处传来模糊的救护车警笛声。胡桃把防狼喷雾塞进{Name}手里。"></Speak>
+		<Speak CharacterID="1" Content="九点出发，现在先吃点东西补充体力！"></Speak>
+	</MainPlot>
+
+</data>
