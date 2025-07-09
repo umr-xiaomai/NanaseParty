@@ -11,6 +11,7 @@ namespace ScenesScripts.MiniGame.Rouge1
 
         [Title("穿透次数")]
         public int penetrationCount = 0;
+
         [Title("射击举距离")]
         public float swordTime = 2f;
 
@@ -47,9 +48,9 @@ namespace ScenesScripts.MiniGame.Rouge1
                 // 如果穿透次数达到上限，销毁自身
                 if (currentPenetrations > penetrationCount)
                 {
-                    Destroy(gameObject);
+                    DestroyThis();
                 }
-                collision.gameObject.GetComponent<MonstersController>().Die();
+                collision.gameObject.GetComponent<MonstersController>().Attack(strength);
             }
         }
         private void DestroyThis ()

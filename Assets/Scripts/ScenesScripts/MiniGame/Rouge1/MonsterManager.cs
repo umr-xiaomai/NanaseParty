@@ -21,7 +21,7 @@ namespace ScenesScripts.MiniGame.Rouge1
         /// 怪兽血量等级 
         /// </summary>
         public long bloodLevel = 1;
-        public void Start ()
+        public void StartGame ()
         {
             nextBoss = GameAPI.GetRandomInAB(8, 15);
             StartCoroutine(UpdateMonsterBloodCall());
@@ -29,7 +29,6 @@ namespace ScenesScripts.MiniGame.Rouge1
 
         public void GenerateMonster (Vector3 position, Quaternion rotation, Transform parent)
         {
-
             if (nextBoss > 0)//普通怪物
             {
                 System.Numerics.BigInteger bloodVolume = GameAPI.GetRandomInAB(3, 7) * bloodLevel;
@@ -38,6 +37,7 @@ namespace ScenesScripts.MiniGame.Rouge1
                 position.z = newMonsterZ;
                 newMonsterZ = -newMonsterZ;
                 var _obj = Instantiate(_monster, position, rotation);
+                _obj.tag = "Monster";
                 _obj.transform.SetParent(parent);
                 _obj.GetComponent<MonstersController>().bloodVolume = bloodVolume;
                 nextBoss--;
@@ -48,6 +48,7 @@ namespace ScenesScripts.MiniGame.Rouge1
                 var _monster = GetRandomItem(BossMonsterList);
                 Debug.Log(_monster.name);
                 var _obj = Instantiate(_monster, position, rotation);
+                _obj.tag = "Monster";
                 _obj.transform.SetParent(parent);
                 _obj.GetComponent<MonstersController>().bloodVolume = bloodVolume;
                 nextBoss = GameAPI.GetRandomInAB(6, 10);
@@ -67,13 +68,17 @@ namespace ScenesScripts.MiniGame.Rouge1
         {
             while (true)
             {
-                yield return new WaitForSeconds(60);
+                yield return new WaitForSeconds(10);
                 bloodLevel++;
             }
-
-
-
-
+        }
+        private void Update ()
+        {
+            if (!Rouge1GameManager.isPlaying)
+            {
+                StopAllCoroutines();
+                return;
+            }
         }
     }
 }
