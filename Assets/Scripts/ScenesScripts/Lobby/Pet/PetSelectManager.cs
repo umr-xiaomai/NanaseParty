@@ -77,7 +77,7 @@ namespace ScenesScripts.Lobby.Pet
             });
             Button_Click_Close();
             GameObject.Find("Pet").GetComponent<PetManager>().UpdatePetStatus();
-
+            GameDataManager.GameData.Money += 50;
 
         }
         public void Button_Click_Close ()

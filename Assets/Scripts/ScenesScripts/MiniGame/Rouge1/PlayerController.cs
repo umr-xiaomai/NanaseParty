@@ -36,23 +36,25 @@ namespace ScenesScripts.MiniGame.Rouge1
         private float timer; // 计时器
         private Vector2 touchStartPos; // 触摸起始位置
 
-        private void Start()
+        private void Start ()
         {
             currentSpeed = baseSpeed;
             timer = 0f;
         }
 
-        private void Update()
+        private void Update ()
         {
             if (!Rouge1GameManager.isPlaying)
             {
                 StopAllCoroutines();
                 return;
             }
+            bloodText.text = Rouge1Utils.FormatBigInteger(blood);
 
             if (blood <= 0)
             {
-                DieCall();
+                Rouge1GameManager.isPlaying = false;
+                animator.SetBool("die", true);
                 return;
             }
 
@@ -70,11 +72,11 @@ namespace ScenesScripts.MiniGame.Rouge1
 
             transform.rotation = Quaternion.Euler(0, 90, 0);
 
-            bloodText.text = Rouge1Utils.FormatBigInteger(blood);
+
             //bloodCanvas.LookAt(Camera.main.transform);
         }
 
-        private void FixedUpdate()
+        private void FixedUpdate ()
         {
             if (!Rouge1GameManager.isPlaying)
             {
@@ -90,14 +92,14 @@ namespace ScenesScripts.MiniGame.Rouge1
         }
 
         // 可选：调试显示当前速度
-        private void OnGUI()
+        private void OnGUI ()
         {
             GUI.Label(new Rect(10, 10, 200, 20), $"当前速度: {currentSpeed:F1}");
             GUI.Label(new Rect(10, 30, 200, 20), $"横向速度: {currentHorizontalSpeed:F1}");
             GUI.Label(new Rect(10, 50, 200, 20), $"灵敏度: {swipeSensitivity:F1}");
         }
 
-        private void OnTriggerEnter(Collider other)
+        private void OnTriggerEnter (Collider other)
         {
             var _tag = other.gameObject.tag;
             Debug.Log("触发碰撞: " + other.gameObject.name);
@@ -115,13 +117,12 @@ namespace ScenesScripts.MiniGame.Rouge1
             }
         }
 
-        private void DieCall()
+        public void DieCall ()
         {
-            Rouge1GameManager.isPlaying = false;
-            animator.SetBool("die", true);
+            Instantiate(Resources.Load<GameObject>("GameObject/Scene/MiniGame/Rouge1/OverCanvas"));
         }
 
-        private void HandleSwipeInput()
+        private void HandleSwipeInput ()
         {
             // 检查是否点击在UI上
             if (EventSystem.current.IsPointerOverGameObject())
@@ -202,17 +203,17 @@ namespace ScenesScripts.MiniGame.Rouge1
             }
         }
 
-        private void CollisionType()
+        private void CollisionType ()
         {
         }
 
-        public void MonsterTriggerCall(BigInteger monsterBlood)
+        public void MonsterTriggerCall (BigInteger monsterBlood)
         {
             blood -= monsterBlood;
         }
 
         [Button(nameof(ImmediatelyDie), "立即死亡")]
-        public void ImmediatelyDie()
+        public void ImmediatelyDie ()
         {
             blood = 0;
         }

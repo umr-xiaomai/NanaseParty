@@ -3076,7 +3076,7 @@ MonoBehaviour:
   skyBox_Light: {fileID: 2100000, guid: 5c80d49013691df48ac94280337e88ce, type: 2}
   skyBox_Night: {fileID: 2100000, guid: 135a7036ca1a07b4e9e162d80e6b6e77, type: 2}
   timeZoneOffset: 8
-  useLocalTime: 1
+  useLocalTime: 0
   dawnStartHour: 5
   duskStartHour: 18
 --- !u!1 &328672008
@@ -11175,7 +11175,7 @@ Canvas:
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
+  m_VertexColorAlwaysGammaSpace: 1
   m_AdditionalShaderChannelsFlag: 25
   m_SortingLayerID: 0
   m_SortingOrder: 1
@@ -12043,7 +12043,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1302436210
 RectTransform:
   m_ObjectHideFlags: 0
@@ -13304,6 +13304,18 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1380707453}
+        m_TargetAssemblyTypeName: Common.SimpleOnceComponent, Assembly-CSharp
+        m_MethodName: PopMessage
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: "\u5267\u60C5\u5C1A\u672A\u66F4\u65B0\u5B8C\u6BD5\uFF0C\u672C\u7248\u672C\u4E0D\u4FDD\u8BC1\u5267\u60C5\u8D28\u91CF\u3002"
           m_BoolArgument: 0
         m_CallState: 2
   Has_ClickAudio: 1

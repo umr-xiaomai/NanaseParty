@@ -68,7 +68,7 @@ namespace ScenesScripts.MiniGame.Rouge1
         {
             while (true)
             {
-                yield return new WaitForSeconds(10);
+                yield return new WaitForSeconds(3);
                 bloodLevel++;
             }
         }

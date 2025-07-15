@@ -138,6 +138,7 @@ namespace ScenesScripts.Lobby
         }
         public bool IsNightTime ()
         {
+            Debug.Log(state);
             float hour = currentTime.Hour + currentTime.Minute / 60f;
             return (state != "day" && state != "day to night");
         }

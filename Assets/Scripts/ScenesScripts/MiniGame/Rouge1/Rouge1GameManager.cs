@@ -1,5 +1,7 @@
+using Common;
 using GameManager;
 using System.Collections;
+using System.Collections.Generic;
 using TetraCreations.Attributes;
 using UnityEngine;
 using UnityEngine.UI;
@@ -19,6 +21,8 @@ namespace ScenesScripts.MiniGame.Rouge1
         [Title("音效")]
         public AudioSource audioSource_effict;
 
+        public List<AudioClip> audioClip_backloops = new();
+
         [Title("得分")]
         public Text text_grace;
         private long grace;
@@ -34,6 +38,22 @@ namespace ScenesScripts.MiniGame.Rouge1
             monsterManager.StartGame();
             swordShootController.StartGame();
             StartCoroutine(GraceEvent());
+            StartCoroutine(WaitForAudioComplete());
+
+        }
+
+
+        // 协程：等待音频播放完成
+        private IEnumerator WaitForAudioComplete ()
+        {
+            while (true)
+            {
+                yield return new WaitWhile(() => audioSource_backLoop.isPlaying);
+                audioSource_backLoop.clip = audioClip_backloops[GameAPI.GetRandomInAB(0, audioClip_backloops.Count - 1)];
+                audioSource_backLoop.Play();
+            }
+
+
         }
         public void PlayShootEffict ()
         {
@@ -47,15 +67,22 @@ namespace ScenesScripts.MiniGame.Rouge1
         {
             while (true)
             {
+                if (!Rouge1GameManager.isPlaying)
+                {
+                    StopAllCoroutines();
+                    yield break;
+
+                }
                 grace++;
                 text_grace.text = $"得分：{grace}";
+
                 yield return new WaitForSeconds(1);
             }
-
         }
         public void ReturnMainLobby ()
         {
             var _ = new LoadingSceneManager<string>("Game-Lobby");
         }
+
     }
 }

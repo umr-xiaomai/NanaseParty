@@ -643,6 +643,8 @@ MonoBehaviour:
   player: {fileID: 1493599432}
   mapPrefabs:
   - {fileID: 5173254706563410837, guid: 2e9b2b5a93f4ab14bb5576ccdeabd24c, type: 3}
+  - {fileID: 5173254706563410837, guid: 026c896c42d784a48a7926b864a91969, type: 3}
+  - {fileID: 5173254706563410837, guid: e29965de1aa168c469861a01cf8a31af, type: 3}
   preloadCount: 10
   destroyDistance: 50
   monsterManager: {fileID: 579747964}
@@ -699,6 +701,12 @@ MonoBehaviour:
   swordShootController: {fileID: 1493599437}
   audioSource_backLoop: {fileID: 676090998}
   audioSource_effict: {fileID: 737724603}
+  audioClip_backloops:
+  - {fileID: 8300000, guid: 9e57a6a9cfc3f25499e573d596536475, type: 3}
+  - {fileID: 8300000, guid: 425db66984f1dbb4fbb60cc3b9f304f3, type: 3}
+  - {fileID: 8300000, guid: 7566c0dc691dd694c8bbc7e4ad53253d, type: 3}
+  - {fileID: 8300000, guid: 638adb4d5f6fa70419145069985bb362, type: 3}
+  - {fileID: 8300000, guid: 571c2c66ec0ee1840aa3e27cab0f81e1, type: 3}
   text_grace: {fileID: 875804394}
 --- !u!1 &605933962
 GameObject:
@@ -831,9 +839,9 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: d4e91d7aff9b57243b3052c7ec3f2721, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.3
+  m_Volume: 1
   m_Pitch: 1
-  Loop: 1
+  Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0

@@ -32,5 +32,9 @@ namespace Common
         {
             var _ = new LoadingSceneManager<string>(sceneName);
         }
+        public void PopMessage (string msg)
+        {
+            PopupManager.PopMessage("提示", msg);
+        }
     }
 }

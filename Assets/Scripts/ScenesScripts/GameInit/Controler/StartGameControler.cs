@@ -1,4 +1,3 @@
-using Common;
 using GameManager;
 using System.Collections.Generic;
 using UnityEngine;
@@ -22,7 +21,7 @@ namespace ScenesScripts
             {
                 Instantiate(Resources.Load<GameObject>("GameObject/Popup/Canvas_Popup_PlayInstructions"));
             }
-            PopupManager.PopMessage("信息", "本包体为测试包体，不可用作发行。");
+            //PopupManager.PopMessage("信息", "本包体为测试包体，不可用作发行。");
         }
         public void StartGame ()
         {
