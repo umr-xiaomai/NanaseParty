@@ -17,10 +17,12 @@ namespace ScenesScripts.Lobby
         public bool useLocalTime = true;
 
         [Header("Time Transition")]
+        [Title("晨光开始时间")]
         [Range(0, 12)]
-        public float dawnStartHour = 6f;   // 晨光开始时间
+        public float dawnStartHour = 6f;
+        [Title("暮光开始时间")]
         [Range(12, 24)]
-        public float duskStartHour = 19f;  // 暮光开始时间
+        public float duskStartHour = 19f;
 
         private DateTime currentTime;
 

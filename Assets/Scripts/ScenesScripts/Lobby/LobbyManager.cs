@@ -40,6 +40,7 @@ namespace ScenesScripts.Lobby
         }
         private async void Start ()
         {
+            Instantiate(Resources.Load<GameObject>("GameObject/UI/StartCanvas"));
             var _path = $"{Application.persistentDataPath}/gameData.json";
             if (!File.Exists(_path))
             {
