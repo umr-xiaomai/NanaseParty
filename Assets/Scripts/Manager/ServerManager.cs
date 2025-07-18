@@ -1,6 +1,8 @@
 using Common;
 using Common.Network;
 using Common.UI;
+using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
 using System.Runtime.CompilerServices;
 using System.Threading.Tasks;
 using UnityEngine;
@@ -18,8 +20,8 @@ namespace GameManager
         public static class Config
         {
             public static IniConfig GameCommonConfig;
-            public static IniConfig CharacterInfo;
-            public static IniConfig Department;
+            public static JObject CharacterInfo;
+            public static JObject Department;
         }
         public static GameDataManager GameData;
         public static class Audio
@@ -31,21 +33,13 @@ namespace GameManager
         /// </summary>
         public static void Init ()
         {
-
-            var _path_CharacterInfo = $"{GameAPI.GetWritePath()}/Config/CharacterInfo.ini";
-            var _path_Department = $"{GameAPI.GetWritePath()}/Config/Department.ini";
             var _path_GameCommonConfig = $"{GameAPI.GetWritePath()}/Config/GameCommonConfig.ini";
-
-            var _obj_c = FileManager.CreatTextFile(_path_CharacterInfo);
-            _obj_c.Write(Resources.Load<TextAsset>("Config/CharacterInfo").text); _obj_c.Close();
-
-            var _obj_d = FileManager.CreatTextFile(_path_Department);
-            _obj_d.Write(Resources.Load<TextAsset>("Config/Department").text); _obj_d.Close();
 
             //Config
             Config.GameCommonConfig = new(_path_GameCommonConfig);
-            Config.CharacterInfo = new(_path_CharacterInfo);
-            Config.Department = new(_path_Department);
+            Config.CharacterInfo = new(JsonConvert.DeserializeObject<JObject>(Resources.Load<TextAsset>("Config/CharacterInfo").text));
+            Debug.Log(Config.CharacterInfo["C1"]["Name"].ToString());
+            Config.Department = new(JsonConvert.DeserializeObject<JObject>(Resources.Load<TextAsset>("Config/Department").text));
 
 
             //Network

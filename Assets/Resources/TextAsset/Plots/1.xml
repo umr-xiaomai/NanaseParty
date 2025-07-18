@@ -14,20 +14,20 @@
 
 	<BranchPlot>
 		<BranchPlotNode ID="S1">
-			<ChangeCharacterImg CharacterID="1" Img="Portrait-Fan1"></ChangeCharacterImg>
+			<ChangeCharacterImg CharacterID="1" Img="Fan1"></ChangeCharacterImg>
 			<Speak CharacterID="1" Content="什么鬼啊！！！！"></Speak>
 			<Speak CharacterID="1" Content="算了。"></Speak>
-			<ChangeCharacterImg CharacterID="1" Img="Portrait-Conscientious"></ChangeCharacterImg>
+			<ChangeCharacterImg CharacterID="1" Img="Conscientious"></ChangeCharacterImg>
 			<Speak CharacterID="1" Content="我是，七濑胡桃，重新认识一下吧。怎么样怎么样，有没有想起来！"></Speak>
 			<Speak CharacterID="2" Content="胡桃啊...好像想起来了。"></Speak>
 		</BranchPlotNode>
 		<BranchPlotNode ID="S2">
-			<ChangeCharacterImg CharacterID="1" Img="Portrait-Conscientious"></ChangeCharacterImg>
+			<ChangeCharacterImg CharacterID="1" Img="Conscientious"></ChangeCharacterImg>
 			<Speak CharacterID="1" Content="是的是的！"></Speak>
 		
 		</BranchPlotNode>
 		<BranchPlotNode ID="S3">
-			<ChangeCharacterImg CharacterID="1" Img="Portrait-Conscientious"></ChangeCharacterImg>
+			<ChangeCharacterImg CharacterID="1" Img="Conscientious"></ChangeCharacterImg>
 			<Speak CharacterID="1" Content="我是，七濑胡桃，重新认识一下吧。"></Speak>
 		</BranchPlotNode>
 	</BranchPlot>
@@ -43,27 +43,27 @@
 		<Speak CharacterID="3" Content="我看着面前的这位少女说道。"></Speak>
 		<Speak CharacterID="1" Content="那不重要，重要的是，从今往后，我们会一起生活一段时间。"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Wave"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Wave"></ChangeCharacterImg>
 		
 		<Speak CharacterID="1" Content="所以，这段时间，请多关照！"></Speak>
 		<Speak CharacterID="2" Content="不解释一下你为什么会突然空降到我家的原因吗？？？"></Speak>
 		
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Conscientious"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Conscientious"></ChangeCharacterImg>
 		<Speak CharacterID="1" SendMessage="Shake"  Content="哎呀~那不重要，重要的是，冰箱....里..还有没有零食？"></Speak>
 		<Speak CharacterID="2" Content="可能..还有一些吧...等等..你要干什么..."></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-NULL"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="NULL"></ChangeCharacterImg>
 		<Speak CharacterID="3" Content="我刚说完，这位少女已经在翻起冰箱了。"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Conscientious"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Conscientious"></ChangeCharacterImg>
 		<Speak CharacterID="1" Content="哇！！！冰箱里还有很多“过期”的食物！那我就帮你消化掉了！！！！"></Speak>
 		<Speak CharacterID="2" Content="慢着.....好吧，你的行动是真的快，所以。"></Speak>
 		<Speak CharacterID="2" Content="所以你到底是谁，解释一下吧。再不说我就要生气了。"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Cry1"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Cry1"></ChangeCharacterImg>
 		<Speak CharacterID="1" Content="哎呀好了好了别生气嘛。话说你真的不记得我了吗？"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Doubt"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Doubt"></ChangeCharacterImg>
 		<Speak CharacterID="1" Content="明明我们小时候经常一起玩呢，你还记得吗？">
 			<Choice JumpID="S1">我想起来了，你是隔壁小美？</Choice>
 			<Choice JumpID="S2">我想起来了，你是胡桃？</Choice>
@@ -73,35 +73,22 @@
 	
 		<Speak CharacterID="2" Content="不过话说在前面，下次可不要“偷偷”消化“过期”食物了。"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Abandon1"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Abandon1"></ChangeCharacterImg>
 		<Speak CharacterID="1" Content="好吧好吧，下次还要。"></Speak>
+		
+		<Speak CharacterID="2" Content="话说回来，以后你打算怎么在这里生活？"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Normall"></ChangeCharacterImg>
-		<Speak CharacterID="1" Content="对了，话说你还记得咱们小时候经常一起去玩的那个商场吗？"></Speak>
-		<Speak CharacterID="1" Content="据说，那里现在已经成为废墟了。"></Speak>
-
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Uncomfortable"></ChangeCharacterImg>
-		<Speak CharacterID="1" Content="可那也是前段时间了，就这几天拆的哦。"></Speak>
-
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Normall"></ChangeCharacterImg>
-		<Speak CharacterID="1" Content="只用了不到一天，那么大的商场就没有了。"></Speak>
-		<Speak CharacterID="2" Content="为什么会这样，是老板不想继续营业了吗？"></Speak>
-		<Speak CharacterID="1" Content="可能不是哦，拆的时候旁边围观的人好像说了什么...老板也是很倒霉之类的话。"></Speak>
-		<Speak CharacterID="2" Content="那看来是有别的原因了。"></Speak>
-		<Speak CharacterID="1" Content="可能是的，不如等有时间了我们一起去调查调查吧，好吧好吧！"></Speak>
-		<Speak CharacterID="2" Content="可以，不过得过几天了。话说回来，以后你打算怎么在这里生活？"></Speak>
-
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Ok"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Ok"></ChangeCharacterImg>
 		<Speak CharacterID="1" Content="这样，以后我们各司其职，你赚钱，我收拾家里。"></Speak>
 		<Speak CharacterID="2" Content="怎么听起来像..."></Speak>
 		<Speak CharacterID="1" Content="这样方便些，但你记得要把冰箱填满哦。"></Speak>
 		<Speak CharacterID="2" Content="......"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Normall"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Normall"></ChangeCharacterImg>
 		<Speak CharacterID="1" Content="我想好了哦，我们这几天呢..先要好好收拾一下屋子，因为这屋子太小啦！！！"></Speak>
 		<Speak CharacterID="1" Content="先把衣柜拆掉换成一个隔间，然后用落地柜用来放衣服，多余出来的空间就可以来养宠物啦。"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Happy1"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Happy1"></ChangeCharacterImg>
 		<Speak CharacterID="1"  SendMessage="Shake" Content="怎么样怎么样，有没有感到很心动？"></Speak>
 		<Speak CharacterID="1" Content="那我们养什么宠物好呢，是狗狗还是小猫？"></Speak>
 		<Speak CharacterID="2" Content="等过几天我们去市场上逛一圈，看到胡桃喜欢的就买来养吧。怎么样。"></Speak>
@@ -110,21 +97,21 @@
 		
 		<Black></Black>
 	
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Love2"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Love2"></ChangeCharacterImg>
 		<Speak CharacterID="1" Content="除了要开一个隔间，养宠物，还要好好布置一下家里！比如，把已经没用的物体全都丢掉。"></Speak>
 		<Speak CharacterID="1" Content="还要养一些花草！最好把家里的小院好好整理一下，这样我们就可以种一些蔬菜水果，等到成熟的时候就可以做菜和吃水果了。"></Speak>
 		<Speak CharacterID="1" Content="然后然后，还要买一台新电视，最好是能玩游戏的那种，这样就可以不用再去电玩城随时随地在家玩游戏了！"></Speak>
 		<Speak CharacterID="2" Content="好多....我晕了....这看来还不是一个三两天就能搞定的事情呀"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Cry1"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Cry1"></ChangeCharacterImg>
 		<Speak CharacterID="1"  SendMessage="Shake" Content="那是当然，我可是要在这里长时间生活的，当然一切都要好好布置，这样才能舒适一些。"></Speak>
 		<Speak CharacterID="1"   Content="顺便也能找回一些我们童年的回忆哦。"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Chew"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Chew"></ChangeCharacterImg>
 		<Speak CharacterID="1"   Content="既然说到这些，那我们不妨明天先去跳蚤市场添置一些新家具，如何?"></Speak>
 		<Speak CharacterID="2" Content="可以呀，那我们明天就出发，现在也不早了，先休息吧！"></Speak>
 
-		<ChangeCharacterImg CharacterID="1" Img="Portrait-Bye"></ChangeCharacterImg>
+		<ChangeCharacterImg CharacterID="1" Img="Bye"></ChangeCharacterImg>
 		<Speak CharacterID="1"   Content="嗯呢，那晚安咯。"></Speak>
 		<DeleteCharacter CharacterID="1" SendMessage="ToRight"></DeleteCharacter>
 

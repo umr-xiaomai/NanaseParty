@@ -1,0 +1,40 @@
+{
+  "root": {
+    "plot": [
+      {
+        "title": "初次见面",
+        "description": "初次与「七濑胡桃」见面，发生了......",
+        "img": "mask1",
+        "id": "1",
+        "reward": {
+          "love": "50"
+        },
+        "condition": {}
+      },
+      {
+        "title": "跳蚤市场奇遇记",
+        "description": "和胡桃去跳蚤市场挑选心怡的物品，到底发生了什么呢.....",
+        "img": "mask2",
+        "id": "2",
+        "reward": {
+          "love": "50"
+        },
+        "condition": {
+          "plot": "1"
+        }
+      },
+      {
+        "title": "花语心愿",
+        "description": "和胡桃帮助年轻花店店员准备求婚惊喜，见证纯真爱恋。",
+        "img": "mask3",
+        "id": "3",
+        "reward": {
+          "love": "50"
+        },
+        "condition": {
+          "plot": "2"
+        }
+      }
+    ]
+  }
+}

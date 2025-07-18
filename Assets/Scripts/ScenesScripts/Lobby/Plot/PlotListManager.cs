@@ -1,5 +1,5 @@
+using Newtonsoft.Json.Linq;
 using System.Collections.Generic;
-using System.Xml.Linq;
 using UnityEngine;
 
 namespace ScenesScripts.Lobby
@@ -15,51 +15,49 @@ namespace ScenesScripts.Lobby
             /// <summary>
             /// 奖励
             /// </summary>
-            public XElement XE_Reward { get; set; }
+            public JToken Reward { get; set; }
             /// <summary>
             /// 解锁条件
             /// </summary>
-            public XElement EnableCondition { get; set; }
-
+            public JToken EnableCondition { get; set; }
         };
+
         public static List<_PlotInfo> PlotInfo = new();
         private GameObject PlotItem;
+
         private void Start ()
         {
             PlotItem = Resources.Load<GameObject>("GameObject/Scene/UIMain/Plot/StageList");
-            XDocument doc = XDocument.Parse(Resources.Load<TextAsset>("Config/plots").text);
-            foreach (var item in doc.Root.Elements())
+
+            // 加载并解析JSON
+            string jsonText = Resources.Load<TextAsset>("Config/plots").text;
+            JObject root = JObject.Parse(jsonText);
+            JArray plots = (JArray)root["root"]["plot"];
+
+            foreach (var plot in plots)
             {
-                var _plotitem = new _PlotInfo();
-
-                //取节点值
-                foreach (var p in item.Elements())
+                var _plotitem = new _PlotInfo
                 {
-                    if (p.Name == "title") _plotitem.title = p.Value;
-                    if (p.Name == "description") _plotitem.description = p.Value;
-                    if (p.Name == "img") _plotitem.img = $"Texture2D/Menhera/Plot/mask/{p.Value}";
-                    if (p.Name == "id") _plotitem.id = p.Value;
-                    if (p.Name == "reward") _plotitem.XE_Reward = p;
-                    if (p.Name == "condition") _plotitem.EnableCondition = p;
-                }
+                    title = (string)plot["title"],
+                    description = (string)plot["description"],
+                    img = $"Texture2D/Menhera/Plot/mask/{(string)plot["img"]}",
+                    id = (string)plot["id"],
+                    Reward = plot["reward"],
+                    EnableCondition = plot["condition"]
+                };
 
-
-                //list和实际panel不绑定。
                 PlotInfo.Add(_plotitem);
-
 
                 var _obj = Instantiate(PlotItem, this.gameObject.transform).GetComponent<PlotItemController>();
                 _obj.PlotText.text = _plotitem.title;
                 _obj.ID = _plotitem.id;
                 _obj.PlotImg.sprite = Resources.Load<Sprite>(_plotitem.img);
                 _obj.Description = _plotitem.description;
-                _obj.XE_Reward = _plotitem.XE_Reward;
+                _obj.Reward = _plotitem.Reward;
                 _obj.EnableCondition = _plotitem.EnableCondition;
-
             }
-            Debug.Log($"剧情数：{PlotInfo.Count}");
 
+            Debug.Log($"剧情数：{PlotInfo.Count}");
         }
     }
-
 }

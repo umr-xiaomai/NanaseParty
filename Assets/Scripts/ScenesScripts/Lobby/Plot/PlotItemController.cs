@@ -1,8 +1,6 @@
-using GameManager;
 using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
 using ScenesScripts.GalPlot;
-using System.Linq;
-using System.Xml.Linq;
 using TetraCreations.Attributes;
 using UnityEngine;
 using UnityEngine.UI;
@@ -26,60 +24,15 @@ namespace ScenesScripts.Lobby
         /// <summary>
         /// 奖励
         /// </summary>
-        public XElement XE_Reward;
+        public JToken Reward;
         /// <summary>
         /// 解锁条件
         /// </summary>
-        public XElement EnableCondition;
+        public JToken EnableCondition;
         /// <summary>
 
         private void Start ()
         {
-            foreach (var item in EnableCondition.Elements())
-            {
-                if (EnableCondition.Elements().Count() == 0)
-                {
-                    Debug.Log($"无条件解锁：{PlotText.text}");
-                    break;
-                }
-                if (item.Name == "plot")//前置剧情
-                {
-                    if (GameDataManager.GameData.PlotData is null)
-                    {
-                        IsEnable = false;
-                        continue;
-                    }
-
-                    var _ = GameDataManager.GameData.PlotData.Find(e => e.id == item.Value);
-                    if (_ is null)
-                    {
-                        IsEnable = false;
-                        continue;
-                    }
-                    if (_.isDone != true)
-                    {
-                        IsEnable = false;
-                        continue;
-                    }
-                }
-                if (item.Name == "love")//好感度条件
-                {
-
-                    float.TryParse(item.Value, out var _condition);
-                    if (_condition >= GameDataManager.GameData.LoveLevel)//不满足条件
-                    {
-                        IsEnable = false;
-                    }
-                }
-
-            }
-            /*
-            if (!IsEnable)//不满足解锁条件
-            {
-                PlotImg.sprite = Resources.Load<Sprite>("Texture2D/Gal/lock");
-                PlotText.text += "(未解锁)";
-
-            }*/
 
 
             if (PlotInfo == null)
@@ -97,8 +50,8 @@ namespace ScenesScripts.Lobby
             _data.Description.text = Description;
             _data.PlotImg.sprite = PlotImg.sprite;
             PlotIStartterManager.ID = ID;
-            GalManager.PlotData.XE_Reward = XE_Reward;
-            Debug.Log(JsonConvert.SerializeObject(XE_Reward));
+            GalManager.PlotData.XE_Reward = Reward;
+            Debug.Log(JsonConvert.SerializeObject(Reward));
 
 
         }

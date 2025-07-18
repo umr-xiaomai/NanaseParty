@@ -13306,18 +13306,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1380707453}
-        m_TargetAssemblyTypeName: Common.SimpleOnceComponent, Assembly-CSharp
-        m_MethodName: PopMessage
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: "\u5267\u60C5\u5C1A\u672A\u66F4\u65B0\u5B8C\u6BD5\uFF0C\u672C\u7248\u672C\u4E0D\u4FDD\u8BC1\u5267\u60C5\u8D28\u91CF\u3002"
-          m_BoolArgument: 0
-        m_CallState: 2
   Has_ClickAudio: 1
 --- !u!82 &1380707449
 AudioSource:

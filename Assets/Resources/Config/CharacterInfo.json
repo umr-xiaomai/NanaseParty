@@ -1,0 +1,207 @@
+{
+    "C1": {
+        "Name": "七濑胡桃",
+        "Age": 16,
+        "ResourcePath": "menhera",
+        "Department": "D1",
+        "Portrait": {
+            "Normall": "normally",
+            "Love": "love",
+            "Love1": "love1",
+            "Love2": "love2",
+            "Love3": "love3",
+            "Love4": "love4",
+            "No": "no",
+            "Ok": "ok",
+            "Pain": "pain",
+            "Phone": "phone",
+            "Phone2": "phone2",
+            "Phone3": "phone3",
+            "Quan1": "quan1",
+            "Received": "received",
+            "Sad": "sad",
+            "Salute1": "salute1",
+            "Shy": "shy",
+            "Sleep": "sleep",
+            "Sleep2": "sleep2",
+            "Sorry": "sorry",
+            "Support": "support",
+            "Uncomfortable": "uncomfortable",
+            "Wao1": "wao1",
+            "Wave": "wave",
+            "Yes": "yes",
+            "Listen": "listen",
+            "Ldle": "Idle",
+            "Hula": "hula",
+            "Hua": "hua",
+            "Happy1": "happy1",
+            "Fan1": "fan1",
+            "Doubt2": "doubt2",
+            "Doubt1": "doubt1",
+            "Doubt": "doubt",
+            "Depressed": "depressed",
+            "Cry1": "cry1",
+            "Cry": "cry",
+            "Conscientious": "conscientious",
+            "Circle": "circle",
+            "Chew": "chew",
+            "Bye2": "bye2",
+            "Bye": "bye",
+            "Bingjiao1": "bingjiao1",
+            "Ask1": "ask1",
+            "Anger": "anger",
+            "Abandon1": "abandon1",
+            "Abandon": "abandon",
+            "NULL": "null"
+        }
+    },
+    "C2": {
+        "Name": "我",
+        "Age": 16,
+        "ResourcePath": "me",
+        "Department": "D2",
+        "Portrait": {
+            "Normall": "null"
+        }
+    },
+    "C3": {
+        "Name": "",
+        "Age": 16,
+        "ResourcePath": "me",
+        "Department": "D2",
+        "Portrait": {
+            "Normall": "null"
+        }
+    },
+    "C4": {
+        "Name": "阿华",
+        "Age": 12,
+        "ResourcePath": "child_1",
+        "Department": "D3",
+        "Portrait": {
+            "Normall": "npc_ct",
+            "Cry": "npc_ctcry",
+            "Sad": "npc_ctsad",
+            "Mile": "npc_ctsmile"
+        }
+    },
+    "C5": {
+        "Name": "黄奶奶",
+        "Age": 60,
+        "ResourcePath": "grand_1",
+        "Department": "D4",
+        "Portrait": {
+            "Normall": "npc_wp103",
+            "Sad": "npc_wp102",
+            "Mile": "npc_wp101"
+        }
+    },
+    "C6": {
+        "Name": "林奶奶",
+        "Age": 72,
+        "ResourcePath": "grand_2",
+        "Department": "D4",
+        "Portrait": {
+            "Normall": "npc_linju101"
+        }
+    },
+    "C7": {
+        "Name": "未知",
+        "Age": 45,
+        "ResourcePath": "grand_3",
+        "Department": "D5",
+        "Portrait": {
+            "Normall": "npc_sp",
+            "Simple": "npc_sp2",
+            "Up": "npc_sp3"
+        }
+    },
+    "C8": {
+        "Name": "超男",
+        "Age": 45,
+        "ResourcePath": "men_1",
+        "Department": "D6",
+        "Portrait": {
+            "Normall": "npc_salesclerk101",
+            "Cry": "npc_salesclerk102",
+            "Serious": "npc_salesclerk103"
+        }
+    },
+    "C9": {
+        "Name": "七濑木实",
+        "Age": 16,
+        "ResourcePath": "mushi",
+        "Department": "D7",
+        "Portrait": {
+            "Normall": "npc_konomi103",
+            "Simple": "npc_konomi102",
+            "Ask": "npc_konomi101",
+            "Anger": "npc_konomi104"
+        }
+    },
+    "C10": {
+        "Name": "七濑太一",
+        "Age": 13,
+        "ResourcePath": "taiyi",
+        "Department": "D8",
+        "Portrait": {
+            "Normall": "npc_tai102",
+            "Nervous": "npc_tai103",
+            "Mile": "npc_tai104",
+            "Cry": "npc_tai101"
+        }
+    },
+    "C11": {
+        "Name": "拳姐",
+        "Age": 25,
+        "ResourcePath": "women_1",
+        "Department": "D8",
+        "Portrait": {
+            "Normall": "npc_at",
+            "Anger": "npc_atangry",
+            "Shy": "npc_atshy",
+            "Mile": "npc_atsmile"
+        }
+    },
+    "C12": {
+        "Name": "商场老板",
+        "Age": 30,
+        "ResourcePath": "mallBoss",
+        "Department": "D8",
+        "Portrait": {
+            "Normall": "normally",
+            "NULL": "null"
+        }
+    },
+    "C13": {
+        "Name": "老园丁",
+        "Age": 60,
+        "ResourcePath": "farmold",
+        "Department": "D2",
+        "Portrait": {
+            "Normall": "npc_Fujiwara",
+            "NULL": "null"
+        }
+    },
+    "C14": {
+        "Name": "健太",
+        "Age": 18,
+        "ResourcePath": "0003",
+        "Department": "D11",
+        "Portrait": {
+            "Normall": "normally",
+            "NULL": "null"
+        }
+    },
+    "C15": {
+        "Name": "小葵",
+        "Age": 18,
+        "ResourcePath": "0004",
+        "Department": "D2",
+        "Portrait": {
+            "Normall": "xiaokui",
+            "NULL": "null"
+        }
+    }
+
+}

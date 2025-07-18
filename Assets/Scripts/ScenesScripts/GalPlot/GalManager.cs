@@ -1,5 +1,6 @@
 using Common;
 using GameManager;
+using Newtonsoft.Json.Linq;
 using ScenesScripts.Lobby;
 using System;
 using System.Collections;
@@ -94,7 +95,7 @@ namespace ScenesScripts.GalPlot
             /// <summary>
             /// 奖励
             /// </summary>
-            public XElement XE_Reward = null;
+            public JToken XE_Reward = null;
 
         }
         public class AudioSystem
@@ -246,19 +247,8 @@ namespace ScenesScripts.GalPlot
                         id = PlotIStartterManager.ID,
                         isDone = true
                     });
-                    if (PlotData.XE_Reward != null)
-                    {
-                        foreach (var item in PlotData.XE_Reward.Elements())
-                        {
-                            if (item.Name == "love")
-                            {
-                                float.TryParse(item.Value, out float love_value);
-                                GameDataManager.GameData.LoveLevel += love_value;
-                                Debug.Log($"增加好感度：{love_value}");
-                                Debug.Log($"现行好感度：{GameDataManager.GameData.LoveLevel}");
-                            }
-                        }
-                    }
+
+                    //在这里添加过关奖励
                 }
                 print("游戏结束!");
                 Button_Click_Close();
@@ -294,14 +284,15 @@ namespace ScenesScripts.GalPlot
                     var _From = PlotData.NowPlotDataNode.Attribute("From").Value;
                     var _CharacterId = PlotData.NowPlotDataNode.Attribute("CharacterID").Value;
 
-                    _.Name = GameManager.ServerManager.Config.CharacterInfo.GetValue(_From, "Name");
+                    _.Name = GameManager.ServerManager.Config.CharacterInfo[_From]["Name"].ToString();
                     _.CharacterID = _CharacterId;
-                    _.Affiliation = GameManager.ServerManager.Config.Department.GetValue(GameManager.ServerManager.Config.CharacterInfo.GetValue(_From, "Department"), "Name");
+                    _.Affiliation = GameManager.ServerManager.Config.Department[GameManager.ServerManager.Config.CharacterInfo[_From]["Department"].ToString()]["Name"].ToString();
                     _.FromID = _From;
-                    var _CameObj = Resources.Load<GameObject>("GameObject/Scene/Gal/Img-Character");//Texture2D/Menhera/Plot/character//1.png
-                    Debug.Log($"立绘切换：" + $"Texture2D/Menhera/Plot/character/{GameManager.ServerManager.Config.CharacterInfo.GetValue(_From, "ResourcePath")}/{GameManager.ServerManager.Config.CharacterInfo.GetValue(_From, "Portrait-Normall")}");
 
-                    _CameObj.GetComponent<Image>().sprite = Resources.Load<Sprite>($"Texture2D/Menhera/Plot/character/{GameManager.ServerManager.Config.CharacterInfo.GetValue(_From, "ResourcePath")}/{GameManager.ServerManager.Config.CharacterInfo.GetValue(_From, "Portrait-Normall")}");
+                    var _CameObj = Resources.Load<GameObject>("GameObject/Scene/Gal/Img-Character");//Texture2D/Menhera/Plot/character//1.png
+                    Debug.Log($"立绘切换：" + $"Texture2D/Menhera/Plot/character/{GameManager.ServerManager.Config.CharacterInfo[_From]["ResourcePath"].ToString()} /{GameManager.ServerManager.Config.CharacterInfo[_From]["Portrait"]["Normall"].ToString()}");
+
+                    _CameObj.GetComponent<Image>().sprite = Resources.Load<Sprite>($"Texture2D/Menhera/Plot/character/{GameManager.ServerManager.Config.CharacterInfo[_From]["ResourcePath"].ToString()}/{GameManager.ServerManager.Config.CharacterInfo[_From]["Portrait"]["Normall"].ToString()}");
                     _.CharacterGameObject = Instantiate(_CameObj, Gal_CharacterImg.gameObject.transform);
 
                     if (PlotData.NowPlotDataNode.Attributes("SendMessage").Count() != 0)
@@ -362,8 +353,8 @@ namespace ScenesScripts.GalPlot
                     var _CharacterID = PlotData.NowPlotDataNode.Attribute("CharacterID").Value;
                     var _obj = GetCharacterObjectByName(_CharacterID);
 
-                    _obj.CharacterGameObject.GetComponent<Image>().sprite = Resources.Load<Sprite>($"Texture2D/Menhera/Plot/character/{GameManager.ServerManager.Config.CharacterInfo.GetValue(_obj.FromID, "ResourcePath")}/{GameManager.ServerManager.Config.CharacterInfo.GetValue(_obj.FromID, PlotData.NowPlotDataNode.Attribute("Img").Value)}");
-                    Debug.Log($"Texture2D/Menhera/Plot/character/{GameManager.ServerManager.Config.CharacterInfo.GetValue(_obj.FromID, "ResourcePath")}/{GameManager.ServerManager.Config.CharacterInfo.GetValue(_obj.FromID, PlotData.NowPlotDataNode.Attribute("Img").Value)}");
+                    _obj.CharacterGameObject.GetComponent<Image>().sprite = Resources.Load<Sprite>($"Texture2D/Menhera/Plot/character/{GameManager.ServerManager.Config.CharacterInfo[_obj.FromID]["ResourcePath"].ToString()}/{GameManager.ServerManager.Config.CharacterInfo[_obj.FromID]["Portrait"][PlotData.NowPlotDataNode.Attribute("Img").Value].ToString()}");
+
                     Button_Click_NextPlot();
                     break;
                 }
